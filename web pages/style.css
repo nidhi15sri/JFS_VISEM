@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+select {
+    padding: 10px;
+    font-size: 18px;
+    width: 320px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+/* Flex layout for image-left and box-right */
+#layoutContainer {
+    display: none;
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+#inventorImg {
+    width: 320px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #333;
+}
+
+#infoBox {
+    background: rgb(253, 246, 246);
+    padding: 0px 80px 200px 0px;
+    width: 55%;
+    border-radius: 0;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.2);
+    text-align: left;
+    border: 4px solid #333;
+}
+
+#inventorName {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    display :None;
+}
+
+#inventorInfo {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: left;
+}
